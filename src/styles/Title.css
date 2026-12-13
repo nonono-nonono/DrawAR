@@ -1,0 +1,20 @@
+#title-box {
+    width: 100%;
+    padding: 0.5em;
+    background-color: #F7FBF9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#title {
+    color: #1F3329;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+#icon {
+    width: 48px;
+    height: 48px;
+}

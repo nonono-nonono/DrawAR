@@ -12,8 +12,8 @@ function App() {
       if (!root) return;
 
       root.addEventListener("beforexrselect", (e) => {
-          const target = e.target as HTMLElement;
-          if (target.closest("button, [data-ui]")) e.preventDefault();
+          if (!(e.target instanceof Element)) return;
+          if (e.target.closest("button")) e.preventDefault();
       });
   });
 

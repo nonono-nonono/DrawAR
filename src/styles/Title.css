@@ -1,14 +1,15 @@
 #title-box {
     width: 100%;
     padding: 0.5em;
-    background-color: #F7FBF9;
+    background-color: #f5fffa;
     display: flex;
     justify-content: center;
     align-items: center;
+    box-shadow: 0 1.5px 3px rgb(192, 192, 192);
 }
 
 #title {
-    color: #1F3329;
+    color: #0e2913;
     display: flex;
     align-items: center;
     gap: 0.5em;

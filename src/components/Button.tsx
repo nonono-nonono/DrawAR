@@ -1,10 +1,13 @@
+import "../styles/Button.css"
+
 type ButtonProps = {
     children: React.ReactNode
+    onClick?: React.MouseEventHandler<HTMLButtonElement>
 }
 
-function Button({children} : ButtonProps) {
+function Button({children, onClick} : ButtonProps) {
   return (
-    <button>{children}</button>
+    <button onClick = {onClick}>{children}</button>
   )
 }
 

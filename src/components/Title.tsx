@@ -6,6 +6,7 @@ type TitleProps = {
 }
 
 function Title({icon, children} : TitleProps) {
+
   return (
     <div id="title-box">
         <h1 id="title">

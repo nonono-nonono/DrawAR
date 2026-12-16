@@ -1,0 +1,15 @@
+button {
+    padding: 0.5em 1em 0.5em 1em;
+    text-align: center;
+    font: inherit;
+    font-weight: 600;
+    border: 0;
+    border-radius: 6px;
+    background-color: rgb(246, 255, 244);
+    box-shadow: 0 1.5px 3px rgb(147, 147, 147);
+}
+
+button * {
+    text-align: center;
+    font-weight: 600;
+}

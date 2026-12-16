@@ -7,7 +7,13 @@ Hi! This is an AR Drawing application designed for mobile devices that is curren
 
 Ensure both devices are on the same network. (Same Wi-Fi)
 
+Ensure you are in the correct directory. (The folder that allows direct access to public, src, etc.)
+
+Run "npm install" in the VSCode terminal to install the dependencies for this application.
+
 Run "npm run dev" in the VSCode terminal to start the app.
+
+If npm does not work, make sure you have node.js installed on your computer! (https://nodejs.org/en/download)
 
 On your mobile device head to the IP given under "Network:".
 
